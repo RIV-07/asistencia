@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^public/assets/(css|js|img|libraries)/[a-zA-Z0-9_.-]+\.(css|js|png|jpe?g|webp|woff2|svg)$ - [END]
+RewriteRule ^(?:index\.php)?$ - [END]
+RewriteRule ^(?:admin|control|api|pase)(?:/[a-z0-9-]+)*/?$ index.php [END]
+RewriteRule ^ - [F]

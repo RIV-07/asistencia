@@ -1,0 +1,7 @@
+.env
+/vendor/
+/storage/imports/*
+/storage/logs/*
+/storage/sessions/*
+*.xlsx
+*.xls
